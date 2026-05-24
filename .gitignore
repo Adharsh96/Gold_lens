@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+backend/.venv/
+
+# Runtime data
+backend/app/goldlens.db
+backend/app/uploads/*
+!backend/app/uploads/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/vite.log
+frontend/vite.err.log
+frontend/vite-*.log
+backend/*.log
+
+# Environment
+.env
+.env.*
+!.env.example

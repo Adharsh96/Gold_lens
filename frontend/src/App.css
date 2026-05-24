@@ -1,0 +1,129 @@
+.icon-button {
+  display: grid;
+  height: 40px;
+  width: 40px;
+  place-items: center;
+  border-radius: 8px;
+  border: 1px solid rgb(0 0 0 / 0.1);
+  background: rgb(255 255 255 / 0.75);
+  color: inherit;
+}
+
+.dark .icon-button {
+  border-color: rgb(255 255 255 / 0.1);
+  background: rgb(255 255 255 / 0.05);
+}
+
+.nav-button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 12px;
+  border-radius: 8px;
+  padding: 12px 14px;
+  color: rgb(113 113 122);
+  transition: 160ms ease;
+}
+
+.nav-button:hover,
+.nav-button-active {
+  background: rgb(212 160 23 / 0.14);
+  color: rgb(120 83 0);
+}
+
+.dark .nav-button-active,
+.dark .nav-button:hover {
+  color: rgb(253 230 138);
+}
+
+.upload-zone {
+  display: grid;
+  min-height: 520px;
+  place-items: center;
+  align-content: center;
+  border: 1px dashed rgb(0 0 0 / 0.18);
+  border-radius: 8px;
+  background: rgb(255 255 255);
+  padding: 40px 24px;
+  text-align: center;
+  transition: 180ms ease;
+}
+
+.dark .upload-zone {
+  border-color: rgb(255 255 255 / 0.16);
+  background: rgb(255 255 255 / 0.04);
+}
+
+.upload-zone-active {
+  border-color: rgb(212 160 23);
+  background: rgb(212 160 23 / 0.1);
+}
+
+.input {
+  min-width: 0;
+  flex: 1;
+  border-radius: 8px;
+  border: 1px solid rgb(0 0 0 / 0.12);
+  background: rgb(255 255 255);
+  padding: 0 16px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: rgb(212 160 23);
+}
+
+.dark .input {
+  border-color: rgb(255 255 255 / 0.12);
+  background: rgb(255 255 255 / 0.06);
+}
+
+.chat-bubble {
+  max-width: 82%;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.chat-ai {
+  margin-right: auto;
+  background: rgb(244 244 245);
+}
+
+.chat-user {
+  margin-left: auto;
+  background: rgb(212 160 23);
+  color: rgb(24 24 27);
+}
+
+.dark .chat-ai {
+  background: rgb(255 255 255 / 0.08);
+}
+
+.tag,
+.tag-gold {
+  display: inline-flex;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.tag {
+  background: rgb(113 113 122 / 0.12);
+  color: rgb(82 82 91);
+}
+
+.tag-gold {
+  background: rgb(212 160 23 / 0.16);
+  color: rgb(120 83 0);
+}
+
+.dark .tag {
+  color: rgb(212 212 216);
+}
+
+.dark .tag-gold {
+  color: rgb(253 230 138);
+}
